@@ -1,0 +1,6 @@
+[user]
+	name = Jana Keller
+	email = jana-keller65@users.noreply.github.com
+[alias]
+	st = status -sb
+	co = checkout
